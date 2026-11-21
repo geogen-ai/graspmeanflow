@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pth
+*.pkl
+*.npz
+*.h5
+*.obj
+*.log
+*.jsonl
+ckpt/
+dataset/
+simeval_data/
+!EquiGraspFlow_MeanFlow/ckpt/
+!EquiGraspFlow_MeanFlow/ckpt/gmf_sg.pth
+!EquiGraspFlow_MeanFlow/ckpt/gmf_jvp.pth

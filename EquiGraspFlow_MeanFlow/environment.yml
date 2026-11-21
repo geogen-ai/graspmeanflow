@@ -1,0 +1,25 @@
+name: equigraspflow
+channels:
+  - defaults
+dependencies:
+  - pip=24.2
+  - python=3.10
+  - pip:
+      - omegaconf
+      - tensorboardX
+      - pyyaml
+      - numpy==1.26
+      # the reported numbers use torch 2.11.0 built for CUDA 12.8, installed as
+      #   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+      # pip alone resolves the default build, which is fine for CPU checks
+      - torch==2.11.0
+      - scipy==1.15.3
+      - tqdm
+      - h5py
+      - open3d==0.16.0
+      - roma
+      - pot==0.9.6.post1
+      - pandas
+      - openpyxl
+      - matplotlib
+      - pytest
