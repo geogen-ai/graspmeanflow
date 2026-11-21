@@ -13,3 +13,7 @@ simeval_data/
 !EquiGraspFlow_MeanFlow/ckpt/
 !EquiGraspFlow_MeanFlow/ckpt/gmf_sg.pth
 !EquiGraspFlow_MeanFlow/ckpt/gmf_jvp.pth
+!EquiGraspFlow_MeanFlow/dataset/
+!EquiGraspFlow_MeanFlow/dataset/SUBSET_MANIFEST.json
+!EquiGraspFlow_MeanFlow/dataset/grasps/**/*.h5
+!EquiGraspFlow_MeanFlow/dataset/splits/**/*.npy

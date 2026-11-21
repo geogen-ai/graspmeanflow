@@ -20,13 +20,20 @@ only run once those packages are installed.
 
 ## Data
 
-**No data is redistributed in this repository.** Experiments use the Bowl,
-Laptop, Mug and Pencil categories of ACRONYM [1], with the preprocessing and
-train/test splits of EquiGraspFlow [2]; obtain them from those sources. ACRONYM
-grasp annotations are released under CC BY-NC 4.0
-(https://creativecommons.org/licenses/by-nc/4.0/), and its object meshes come
-from ShapeNetSem, subject to the ShapeNet terms of use
-(https://shapenet.org/terms).
+Experiments use the Bowl, Laptop, Mug and Pencil categories of ACRONYM [1],
+with the preprocessing and train/test splits of EquiGraspFlow [2]; obtain the
+full data from those sources. `EquiGraspFlow_MeanFlow/dataset/` bundles only the
+following for twelve objects:
+
+| Content | Origin | Terms |
+|---|---|---|
+| `grasps/<Category>/*.h5` | ACRONYM [1], unmodified | CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); non-commercial research use with attribution |
+| `splits/<Category>/idxs_*.npy`, `SUBSET_MANIFEST.json` | train/test split of this subset | MIT (`LICENSE`) |
+
+**Meshes and point clouds are not included.** ACRONYM references ShapeNetSem
+geometry, whose terms of use (https://shapenet.org/terms) do not permit
+redistribution. Anyone reusing the bundled annotations must honour the
+non-commercial terms of [1].
 
 ## Checkpoints
 

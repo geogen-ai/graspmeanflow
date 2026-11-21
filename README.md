@@ -87,8 +87,15 @@ Based on Simulation. ICRA, 2021.
 [2] B. Lim, J. Kim, J. Kim, Y. Lee, and F. C. Park. EquiGraspFlow: SE(3)-Equivariant
 6-DoF Grasp Pose Generative Flows. CoRL, 2024.
 
-Meshes and grasp annotations are not redistributed here (see
-`DATA_LICENSES.md`).
+### Annotation subset (included)
+
+`EquiGraspFlow_MeanFlow/dataset/` contains the grasp annotations of a
+twelve-object subset (two train and one held-out object per category), with
+splits that index this subset; `SUBSET_MANIFEST.json` lists the objects. Meshes
+and point clouds are not redistributed (ShapeNetSem terms; see
+`DATA_LICENSES.md`), so the loader needs the meshes from the full dataset to
+run. When installing the full dataset, replace `dataset/` as a whole, including
+`splits/`: the bundled split files index the subset, not the full categories.
 
 The loader reads `dataset/` relative to the `EquiGraspFlow_MeanFlow` working
 directory (`DATASET_DIR` in `loaders/acronym.py`). Point clouds are scaled by 8
