@@ -1,4 +1,4 @@
-# GraspMeanFlow: SE(3)-Equivariant MeanFlow for Few-Step 6-DoF Grasp Pose Generation
+# GraspMeanFlow: SE(3)-Equivariant MeanFlow for Few-Step 6-DoF Grasp Generation
 
 [[arXiv]](https://arxiv.org/abs/2608.03295)
 
@@ -272,9 +272,9 @@ retained verbatim in `EquiGraspFlow_MeanFlow/LICENSE`.
 If you find this code useful, please cite:
 
 ```bibtex
-@article{graspmeanflow2026,
-  title   = {GraspMeanFlow: SE(3)-Equivariant MeanFlow for Few-Step 6-DoF Grasp Pose Generation},
-  author  = {TODO},
+@article{kwon2026graspmeanflow,
+  title   = {GraspMeanFlow: SE(3)-Equivariant MeanFlow for Few-Step 6-DoF Grasp Generation},
+  author  = {Kwon, Jiyong and Bai, Yikun and Mollaali, Amirhossein and Lin, Guang},
   journal = {arXiv preprint arXiv:2608.03295},
   year    = {2026}
 }
